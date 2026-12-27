@@ -1,6 +1,6 @@
 # Hi, I'm Amit Shukla 👋
 
-**Senior Software Engineer at Atlassian** · Backend & distributed systems · Building toward AI platform engineering
+**Senior Software Engineer** · Backend & distributed systems · Building toward AI platform engineering
 📍 Bengaluru, India
 
 I've spent ~14 years building backend systems that stay up under real load: multi-tenant SaaS platforms, high-throughput APIs, event-driven pipelines and last-mile delivery logistics. These days I'm focused on the infrastructure that makes LLM and agent features safe, reliable and affordable to run at scale.
